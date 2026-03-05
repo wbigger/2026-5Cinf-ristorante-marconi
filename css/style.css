@@ -1,0 +1,201 @@
+/* ============================================================
+   Ristorante Marconi - Stili personalizzati
+   ============================================================ */
+
+/* --- Layout generale --- */
+body {
+    background-color: #f8f5f0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #2c2c2c;
+}
+
+/* --- Navbar --- */
+.navbar {
+    background-color: #6b1d1d !important;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.3);
+}
+
+.navbar-brand {
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    color: #f5e6c8 !important;
+}
+
+.nav-link {
+    color: #f5e6c8 !important;
+    font-weight: 500;
+    transition: color 0.2s;
+}
+
+.nav-link:hover,
+.nav-link.active {
+    color: #ffffff !important;
+    text-decoration: underline;
+}
+
+/* --- Titolo pagina --- */
+.page-title {
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: #6b1d1d;
+    margin-bottom: 1.5rem;
+    border-bottom: 2px solid #6b1d1d;
+    padding-bottom: 0.5rem;
+}
+
+/* --- Tabella vini --- */
+.table-vini {
+    background-color: #ffffff;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.table-vini thead {
+    background-color: #6b1d1d;
+    color: #f5e6c8;
+}
+
+.table-vini thead th {
+    font-weight: 600;
+    letter-spacing: 0.3px;
+    border: none;
+    padding: 0.85rem 1rem;
+}
+
+.table-vini tbody tr:hover {
+    background-color: #fdf3e7;
+}
+
+.table-vini td {
+    vertical-align: middle;
+    padding: 0.75rem 1rem;
+}
+
+/* --- Badge tipo vino --- */
+.badge-rosso {
+    background-color: #8b1a1a;
+    color: #fff;
+    padding: 0.3em 0.7em;
+    border-radius: 20px;
+    font-size: 0.8rem;
+    font-weight: 600;
+}
+
+.badge-bianco {
+    background-color: #c9a84c;
+    color: #fff;
+    padding: 0.3em 0.7em;
+    border-radius: 20px;
+    font-size: 0.8rem;
+    font-weight: 600;
+}
+
+.badge-rosato {
+    background-color: #d4607a;
+    color: #fff;
+    padding: 0.3em 0.7em;
+    border-radius: 20px;
+    font-size: 0.8rem;
+    font-weight: 600;
+}
+
+/* --- Icone azioni --- */
+.btn-azione {
+    border: none;
+    background: transparent;
+    padding: 0.2rem 0.4rem;
+    border-radius: 4px;
+    transition: background-color 0.2s, transform 0.1s;
+}
+
+.btn-azione:hover {
+    transform: scale(1.15);
+}
+
+.btn-modifica {
+    color: #0d6efd;
+}
+
+.btn-modifica:hover {
+    background-color: #e8f0fe;
+}
+
+.btn-elimina {
+    color: #dc3545;
+}
+
+.btn-elimina:hover {
+    background-color: #fde8ea;
+}
+
+/* --- Form inserimento / modifica --- */
+.form-card {
+    background-color: #ffffff;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    padding: 2rem;
+    max-width: 600px;
+}
+
+.form-label {
+    font-weight: 600;
+    color: #4a4a4a;
+}
+
+.form-control:focus,
+.form-select:focus {
+    border-color: #6b1d1d;
+    box-shadow: 0 0 0 0.2rem rgba(107, 29, 29, 0.2);
+}
+
+/* --- Bottoni principali --- */
+.btn-primary-custom {
+    background-color: #6b1d1d;
+    border-color: #6b1d1d;
+    color: #fff;
+    font-weight: 600;
+    padding: 0.5rem 1.6rem;
+    border-radius: 6px;
+    transition: background-color 0.2s;
+}
+
+.btn-primary-custom:hover {
+    background-color: #8b2525;
+    border-color: #8b2525;
+    color: #fff;
+}
+
+.btn-secondary-custom {
+    background-color: #6c757d;
+    border-color: #6c757d;
+    color: #fff;
+    font-weight: 600;
+    padding: 0.5rem 1.6rem;
+    border-radius: 6px;
+}
+
+/* --- Alert messaggi --- */
+.alert-success-custom {
+    background-color: #d4edda;
+    border-color: #c3e6cb;
+    color: #155724;
+    border-radius: 6px;
+}
+
+.alert-error-custom {
+    background-color: #f8d7da;
+    border-color: #f5c6cb;
+    color: #721c24;
+    border-radius: 6px;
+}
+
+/* --- Footer --- */
+.site-footer {
+    margin-top: 3rem;
+    padding: 1rem 0;
+    text-align: center;
+    color: #888;
+    font-size: 0.85rem;
+    border-top: 1px solid #ddd;
+}
